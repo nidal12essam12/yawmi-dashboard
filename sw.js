@@ -1,5 +1,5 @@
 /* Yawmi service worker — offline app shell */
-var CACHE = 'yawmi-v1.3.0';
+var CACHE = 'yawmi-v1.3.1';
 var ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png',
   './assistant/welcome.png', './assistant/ready.png', './assistant/sad.png',
   './assistant/bored.png', './assistant/eating.png', './assistant/happy.png'];
